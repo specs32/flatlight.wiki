@@ -1,5 +1,3 @@
-#  Flatlight
-
 ## What is Flatlight?
 
 
