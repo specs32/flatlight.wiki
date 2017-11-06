@@ -1,1 +1,0 @@
-Some harware stuff
