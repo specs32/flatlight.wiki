@@ -3,16 +3,18 @@
 
 A (relatively) powerful light, that nicely fits into your pockets because it's flat like a phone ;)
 
-This Project is intended for educational and private use. (Probably to show how not to do a few things^^)
+This Project is intended for educational and private use. 
 
-I designed the "Flatlight" myself, searching for circuits online and creating the schematics and layout with KiCAD.
+I designed "Flatlight" myself, searching for circuits online and creating the schematics and layout with KiCAD.
 
 I made a few prototypes from bare copper PCB to the finished device, including printing the transparencies, exposing, developing, etching, cleaning, filing, placing the components and reflow soldering the board on a hot aluminium plate.
+
+The time needed to build the Hardware yourself takes up to 8 Hours if you do all the steps manually. 
+Programming however ...
 
 ## Building the Flatlight
 
 You should find everything you need in the KiCAD Folder to get started Hardwarewise.
-
 
 
 ## Code for the Flatlight
