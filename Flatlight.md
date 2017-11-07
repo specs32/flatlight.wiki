@@ -12,10 +12,35 @@ I made a few prototypes from bare copper PCB to the finished device, including p
 The time needed to build the Hardware yourself takes up to 8 Hours if you do all the steps manually. 
 Programming however ...
 
+The cost depends on the revision and your source of the hardware but in my case it was roundabout 20-25 €uros. 
+A BOM (Bill of Material) with cost calculation as spreadsheet might be found in within some revisions in the KiCAD folder.
+
 ## Building the Flatlight
 
-You should find everything you need in the KiCAD Folder to get started Hardwarewise.
+Various skills are needed to completely build one yourself including (but not limited to ;P )
 
+* regular craftsmanship 
+* chemistry
+* electronics and computer hardware
+* software development
+
+
+also you need a little bit equipment :
+
+* printable tranparencies (i prefer ink) (scissors stickytape)
+* a printer with at least 600 dpi that is able to dispense generous amounts of ink.
+* Photosensitive PCB Base Material (saw, file, sandpaper)
+* A UV-Lamp 480nm and a pure yellow/red 360nm light source
+* chemistry to develop (2 % NaOH in H2O in my case)
+* chemistry to etch
+* chemistry to clean
+* lötpaste
+smd bauteile die in der BOM / auf dem Board vorhanden sind
+einen guten feinen lötkolben und zinn mit flux,
+Isopropanol zum reinigen
+säge, feilen und schleifpapier dremel und fräser
+handschuhe schutzbrille kittel spatel waage 
+mehrere gefäße für die lösungen etc.
 
 ## Code for the Flatlight
 
