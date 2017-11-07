@@ -48,9 +48,9 @@ also you need a little bit equipment :
 
 and maybe yours looks a little bit like this after 8 hours of work ;)
 
-[[/img/photo_2017-07-20_19-24-12.jpg|Flatlight]]
+[[/img/photo_2017-07-20_19-24-12.jpg|Flatlight|width=250]]
 
-![Mandala](https://github.com/specs32/flatlight/blob/master/pictures/)
+
 ## Code for the Flatlight
 
 There are example programs for the Arduino IDE and C in the Arduino folder of this repository. 
