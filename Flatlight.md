@@ -9,39 +9,46 @@ I designed "Flatlight" myself, searching for circuits online and creating the sc
 
 I made a few prototypes from bare copper PCB to the finished device, including printing the transparencies, exposing, developing, etching, cleaning, filing, placing the components and reflow soldering the board on a hot aluminium plate.
 
-The time needed to build the Hardware yourself takes up to 8 Hours if you do all the steps manually. 
-Programming however ...
-
 The cost depends on the revision and your source of the hardware but in my case it was roundabout 20-25 €uros. 
 A BOM (Bill of Material) with cost calculation as spreadsheet might be found in within some revisions in the KiCAD folder.
 
 ## Building the Flatlight
 
-Various skills are needed to completely build one yourself including (but not limited to ;P )
+How you really build it is up to you, but you need a lot of stuff, some of which is not cheap.
+There are countless videos on YT that show various techniques how to create a PCB, solder, place, SMD components, reflow them and so on ... 
+
+Anyhow, various skills are needed to completely build one yourself including (but not limited to ;P )
 
 * regular craftsmanship 
 * chemistry
 * electronics and computer hardware
 * software development
 
-
 also you need a little bit equipment :
 
 * printable tranparencies (i prefer ink) (scissors stickytape)
 * a printer with at least 600 dpi that is able to dispense generous amounts of ink.
 * Photosensitive PCB Base Material (saw, file, sandpaper)
-* A UV-Lamp 480nm and a pure yellow/red 360nm light source
-* chemistry to develop (2 % NaOH in H2O in my case)
-* chemistry to etch
-* chemistry to clean
-* lötpaste
-smd bauteile die in der BOM / auf dem Board vorhanden sind
-einen guten feinen lötkolben und zinn mit flux,
-Isopropanol zum reinigen
-säge, feilen und schleifpapier dremel und fräser
-handschuhe schutzbrille kittel spatel waage 
-mehrere gefäße für die lösungen etc.
+* A UV-Lamp and a pure yellow/red light source
+* chemistry to develop (2 % NaOH in H2O in my case) (fine scales, glass container)
+      (plastic tweezers, water to flush, a soft small brush, 
+      a few plastic containers.. ice cream boxes are good :D)
+* chemistry to etch (FeCl3 for example, glas container, more water to flush)
+* chemistry to clean (isopropanol) (Paper towels)
+* a small drillpress, a dremel works too, a 0.8mm Mill and a 1.0mm Mill 
+     (Eyeprotection / respirator, a fine file and 400/800 grit sandpaper)
+* a multimeter
+* Solder paste
+* the SMD parts from the BOM 
+* an electronics soldering iron and the rest of the parts from the BOM
+     (tin with flux core, extra flux, 1 mm copper braid and wire, isopropanol, paper towels)
+* small magnets, 5mm diameter, 3mm thick (superglue)
+* Epoxy (a scale and level)
+* and a whole bunch of other stuff i can't think of right now.
 
+and maybe yours looks a little bit like this after 8 hours of work ;)
+
+![Mandala](https://github.com/specs32/flatlight/blob/master/pictures/photo_2017-07-20_19-24-12.jpg)
 ## Code for the Flatlight
 
 There are example programs for the Arduino IDE and C in the Arduino folder of this repository. 
